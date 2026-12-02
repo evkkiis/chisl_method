@@ -6,5 +6,9 @@
 ![](screens/4.png)
 
 ---
-
+# Вывод кода для задания №2.
+![](screens/a.png)
+![](screens/b.png)
+![](screens/c.png)
+![](screens/d.png)
 
