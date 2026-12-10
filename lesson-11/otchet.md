@@ -1,4 +1,4 @@
 # Вывод кода для задания №1.
 ---
-![](screen/1.png)
-![](screen/2.png)
+![](screen/plot1.png)
+![](screen/table1.png)
