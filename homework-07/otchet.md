@@ -1,15 +1,18 @@
-# Отчет вывода по заданиям
+# Вывод кода
 ---
 
-## Графики:
-
-![](screens/plot1.png)
-![](screens/plot2.png)
-![](screens/plot3.png)
-![](screens/plot4.png)
-![](screens/plot5.png)
+![](screens/result1.png)
+![](screens/result2.png)
+![](screens/result3.png)
+![](screens/result4.png)
+![](screens/result5.png)
 
 ---
-## Вывод терминала:
+# Графики
+---
+*Задание №1*
+![](screens/task1_plot.png)
 
-![](screens/terminal.png)
+
+*Задание №2*
+![](screens/task2_plot.png)

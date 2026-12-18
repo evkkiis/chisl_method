@@ -8,7 +8,6 @@
 ![](screens/plot3.png)
 ![](screens/plot4.png)
 ![](screens/plot5.png)
-![](screens/plot6.png)
 
 ---
 ## Вывод терминала:

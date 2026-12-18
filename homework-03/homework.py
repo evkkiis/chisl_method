@@ -2,6 +2,7 @@ import math
 from decimal import Decimal, getcontext
 import random
 
+# 12.11.2026
 #Блок №1. Абсолютная и относительная погрешность
 
 print("--- Задание №1 ---")

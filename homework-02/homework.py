@@ -4,8 +4,8 @@ import time
 import numpy as np
 import random
 import sys
-
-#Блок №1. Обусловленность задачи
+# 12.11.2026
+# Блок №1. Обусловленность задачи
 
 print("--- Задача 1 ---")
 cond1 = 0.5
