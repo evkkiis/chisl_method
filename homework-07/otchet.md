@@ -5,6 +5,9 @@
 
 ![](screens/plot1.png)
 ![](screens/plot2.png)
+![](screens/plot3.png)
+![](screens/plot4.png)
+![](screens/plot5.png)
 
 ---
 ## Вывод терминала:

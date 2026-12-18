@@ -1,6 +1,8 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
+# Интерполяция по табличным данным
+
 def check_dom(A):
     """Проверка строгого диагонального преобладания."""
     ok = True
