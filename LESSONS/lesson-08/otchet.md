@@ -1,7 +1,12 @@
-![](screens/1.png)
-![](screens/2.png)
-![](screens/3.png)
-![](screens/4.png)
-![](screens/5.png)
-![](screens/6.png)
+# Результат кода
+---
+![](screens/result1.png)
+![](screens/result2.png)
+![](screens/result3.png)
+![](screens/result4.png)
+![](screens/result5.png)
+![](screens/result6.png)
+---
+# График
 ![](screens/grafik.png)
+---
