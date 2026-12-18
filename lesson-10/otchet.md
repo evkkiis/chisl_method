@@ -1,7 +1,7 @@
 # Вывод кода для задания №1.
 ---
-![](screens/1.png)
-![](screens/2.png)
+![](screens/table1.png)
+![](screens/table2.png)
 
 ---
 # Графики
