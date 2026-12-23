@@ -19,7 +19,7 @@ sum_err = dx + dy
 print(f"Сумма: {sum_val} ± {sum_err}")
 diff_val = x - y
 diff_err = dx + dy
-print(f"Разность: {round(diff_val, 3)} ± {diff_err}") # округлили для красоты
+print(f"Разность: {round(diff_val, 3)} ± {diff_err}")
 print()
 
 #Задача №3
