@@ -1,0 +1,56 @@
+key,count,first_seen,last_seen,title
+browser:browser.exe:Идёт звонок · Яндекс Телемост — Яндекс Браузер,50,2026-12-21T11:43:20,2026-12-21T13:15:09,Идёт звонок · Яндекс Телемост — Яндекс Браузер
+browser:browser.exe:PersonalMonitor — Яндекс Браузер,34,2026-12-21T11:46:35,2026-12-21T13:21:44,PersonalMonitor — Яндекс Браузер
+app:explorer.exe,24,2026-12-21T11:44:16,2026-12-21T13:22:33,Проводник
+browser:browser.exe:Диаграмма без названия - draw.io — Яндекс Браузер,22,2026-12-21T12:35:48,2026-12-21T13:22:29,Диаграмма без названия - draw.io — Яндекс Браузер
+app:winword.exe,18,2026-12-21T12:01:31,2026-12-21T12:52:04,зачет-архитектура-Булаева.docx - Word
+browser:browser.exe:bileti/architect.md at main · yaroslavrychikin-crypto/bileti — Яндекс Браузер,13,2026-12-21T11:49:07,2026-12-21T13:12:38,bileti/architect.md at main · yaroslavrychikin-crypto/bileti — Яндекс Браузер
+app:code,13,2026-12-23T11:52:58,2026-12-23T13:02:52,тестирование лабораторная.docx - testinng_course - Visual Studio Code
+app:windowsterminal.exe,11,2026-12-21T11:43:03,2026-12-21T12:01:26,C:\Windows\py.exe
+browser:browser.exe:hw-architecture-course/PASS/pass.md at main · evkkiis/hw-architecture-course — Яндекс Браузер,10,2026-12-21T12:53:58,2026-12-21T13:12:47,hw-architecture-course/PASS/pass.md at main · evkkiis/hw-architecture-course — Яндекс Браузер
+browser:browser.exe:Яндекс Телемост — Яндекс Браузер,10,2026-12-21T13:01:11,2026-12-21T13:19:27,Яндекс Телемост — Яндекс Браузер
+browser:browser.exe:Новая вкладка — Яндекс Браузер,8,2026-12-21T11:45:35,2026-12-21T13:18:58,Новая вкладка — Яндекс Браузер
+browser:browser.exe:hw-architecture-course/PASS at main · evkkiis/hw-architecture-course — Яндекс Браузер,8,2026-12-21T12:53:54,2026-12-21T13:08:41,hw-architecture-course/PASS at main · evkkiis/hw-architecture-course — Яндекс Браузер
+browser:browser:Идёт звонок · Яндекс Телемост — Яндекс Браузер,7,2026-12-23T11:50:48,2026-12-23T13:03:34,Идёт звонок · Яндекс Телемост — Яндекс Браузер
+browser:browser:bileti/chisel_method.pdf at main · yaroslavrychikin-crypto/bileti — Яндекс Браузер,7,2026-12-23T11:50:55,2026-12-23T12:50:28,bileti/chisel_method.pdf at main · yaroslavrychikin-crypto/bileti — Яндекс Браузер
+browser:browser.exe:architectura-apparatnix-sredstv/Theory at main · yaroslavrychikin-crypto/architectura-apparatnix-sredstv — Яндекс Браузер,6,2026-12-21T11:46:40,2026-12-21T13:12:46,architectura-apparatnix-sredstv/Theory at main · yaroslavrychikin-crypto/architectura-apparatnix-sredstv — Яндекс Браузер
+app:code.exe,6,2026-12-21T12:47:43,2026-12-21T12:54:04,Visual Studio Code
+browser:browser.exe:hw-architecture-course/PASS/image/schema.png at main · evkkiis/hw-architecture-course — Яндекс Браузер,6,2026-12-21T13:13:02,2026-12-21T13:18:51,hw-architecture-course/PASS/image/schema.png at main · evkkiis/hw-architecture-course — Яндекс Браузер
+browser:browser:Итерационный метод Якоби для решения СЛАУ — Яндекс Браузер,5,2026-12-23T12:03:44,2026-12-23T12:04:53,Итерационный метод Якоби для решения СЛАУ — Яндекс Браузер
+browser:browser.exe:— Яндекс Браузер,4,2026-12-21T11:45:34,2026-12-21T13:19:24,— Яндекс Браузер
+browser:browser.exe:Setup — Яндекс Браузер,4,2026-12-21T11:45:38,2026-12-21T11:46:22,Setup — Яндекс Браузер
+browser:browser.exe:evkkiis/hw-architecture-course — Яндекс Браузер,4,2026-12-21T12:53:49,2026-12-21T13:18:55,evkkiis/hw-architecture-course — Яндекс Браузер
+browser:browser.exe:chat.deepseek.com/a/chat/s/d57f75ad-9da6-4f77-9071-a3cd55b074ab — Яндекс Браузер,2,2026-12-21T11:45:47,2026-12-21T11:45:48,chat.deepseek.com/a/chat/s/d57f75ad-9da6-4f77-9071-a3cd55b074ab — Яндекс Браузер
+browser:browser.exe:Вход — Яндекс Браузер,2,2026-12-21T11:46:28,2026-12-21T11:46:28,Вход — Яндекс Браузер
+browser:browser.exe:Выполнение ДЗ Якоби - DeepSeek — Яндекс Браузер,2,2026-12-21T11:48:16,2026-12-21T11:48:16,Выполнение ДЗ Якоби - DeepSeek — Яндекс Браузер
+"browser:browser.exe:Online Python Compiler на русском - IDE, редактор, интерпретатор — Яндекс Браузер",2,2026-12-21T11:48:18,2026-12-21T11:48:18,"Online Python Compiler на русском - IDE, редактор, интерпретатор — Яндекс Браузер"
+browser:browser.exe:Помощь с решением — Яндекс Браузер,2,2026-12-21T11:48:21,2026-12-21T11:48:21,Помощь с решением — Яндекс Браузер
+browser:browser.exe:Яндекс — Яндекс Браузер,2,2026-12-21T11:48:22,2026-12-21T11:48:22,Яндекс — Яндекс Браузер
+browser:browser.exe:как отзеркалить камеру портативная юсб винда 11 — Яндекс Браузер,2,2026-12-21T11:49:09,2026-12-21T11:49:09,как отзеркалить камеру портативная юсб винда 11 — Яндекс Браузер
+browser:browser.exe:Отзеркаливание USB-камеры в Windows 11 — Яндекс Браузер,2,2026-12-21T11:49:10,2026-12-21T11:49:10,Отзеркаливание USB-камеры в Windows 11 — Яндекс Браузер
+browser:browser.exe:Journal — Яндекс Браузер,2,2026-12-21T11:55:36,2026-12-21T11:55:38,Journal — Яндекс Браузер
+browser:searchhost.exe:Поиск,2,2026-12-21T12:10:40,2026-12-21T12:10:40,Поиск
+app:snippingtool.exe,2,2026-12-21T12:41:52,2026-12-21T12:41:52,Наложение Ножниц
+browser:browser.exe:evkkiis/database-medical-practice — Яндекс Браузер,2,2026-12-21T12:53:40,2026-12-21T12:53:40,evkkiis/database-medical-practice — Яндекс Браузер
+browser:browser.exe:evkkiis — Яндекс Браузер,2,2026-12-21T12:53:45,2026-12-21T12:53:45,evkkiis — Яндекс Браузер
+browser:browser.exe:Приложению telemost.yandex.ru предоставлен доступ к вашему экрану.,2,2026-12-21T13:02:09,2026-12-21T13:02:09,Приложению telemost.yandex.ru предоставлен доступ к вашему экрану.
+browser:browser.exe:archetiktura_apparatnih_sredstv/exam at main · barrystepan-spec/archetiktura_apparatnih_sredstv — Яндекс Браузер,2,2026-12-21T13:19:25,2026-12-21T13:19:25,archetiktura_apparatnih_sredstv/exam at main · barrystepan-spec/archetiktura_apparatnih_sredstv — Яндекс Браузер
+app:windowsterminal,2,2026-12-23T11:50:29,2026-12-23T11:52:52,C:\Windows\py.exe
+browser:browser:PersonalMonitor — Яндекс Браузер,2,2026-12-23T11:50:40,2026-12-23T13:06:15,PersonalMonitor — Яндекс Браузер
+app:shellhost,2,2026-12-23T12:00:20,2026-12-23T12:08:35,Быстрые настройки
+browser:browser:yaroslavrychikin-crypto — Яндекс Браузер,2,2026-12-23T12:03:09,2026-12-23T12:05:05,yaroslavrychikin-crypto — Яндекс Браузер
+browser:browser:yaroslavrychikin-crypto / Repositories — Яндекс Браузер,2,2026-12-23T12:03:12,2026-12-23T12:05:10,yaroslavrychikin-crypto / Repositories — Яндекс Браузер
+browser:browser:chisl-metod/Якоби 11 часть.pdf at main · yaroslavrychikin-crypto/chisl-metod — Яндекс Браузер,2,2026-12-23T12:03:29,2026-12-23T12:05:02,chisl-metod/Якоби 11 часть.pdf at main · yaroslavrychikin-crypto/chisl-metod — Яндекс Браузер
+browser:browser:Вход — Яндекс Браузер,1,2026-12-23T11:50:32,2026-12-23T11:50:32,Вход — Яндекс Браузер
+app:winword,1,2026-12-23T11:52:54,2026-12-23T11:52:54,лабораторная_6_7_8 (1).docx  -  защищенный просмотр - Word
+browser:browser:yaroslavrychikin-crypto/chisl-metod — Яндекс Браузер,1,2026-12-23T12:03:23,2026-12-23T12:03:23,yaroslavrychikin-crypto/chisl-metod — Яндекс Браузер
+browser:browser:Якоби 11 часть (1).pdf — Яндекс Браузер,1,2026-12-23T12:03:42,2026-12-23T12:03:42,Якоби 11 часть (1).pdf — Яндекс Браузер
+app:explorer,1,2026-12-23T12:04:17,2026-12-23T12:04:17,explorer
+browser:browser:yaroslavrychikin-crypto/bileti — Яндекс Браузер,1,2026-12-23T12:05:13,2026-12-23T12:05:13,yaroslavrychikin-crypto/bileti — Яндекс Браузер
+app:snippingtool,1,2026-12-23T13:02:49,2026-12-23T13:02:49,Наложение Ножниц
+browser:browser:testinng_course/LABS/lab-01/тестирование лабораторная.docx at main · evkkiis/testinng_course — Яндекс Браузер,1,2026-12-23T13:03:39,2026-12-23T13:03:39,testinng_course/LABS/lab-01/тестирование лабораторная.docx at main · evkkiis/testinng_course — Яндекс Браузер
+browser:browser:evkkiis — Яндекс Браузер,1,2026-12-23T13:03:49,2026-12-23T13:03:49,evkkiis — Яндекс Браузер
+browser:browser:Your Repositories — Яндекс Браузер,1,2026-12-23T13:03:54,2026-12-23T13:03:54,Your Repositories — Яндекс Браузер
+browser:browser:evkkiis/chisl_method — Яндекс Браузер,1,2026-12-23T13:03:55,2026-12-23T13:03:55,evkkiis/chisl_method — Яндекс Браузер
+browser:browser:chisl_method/PASS at main · evkkiis/chisl_method — Яндекс Браузер,1,2026-12-23T13:03:58,2026-12-23T13:03:58,chisl_method/PASS at main · evkkiis/chisl_method — Яндекс Браузер
+browser:browser:Новая вкладка — Яндекс Браузер,1,2026-12-23T13:04:03,2026-12-23T13:04:03,Новая вкладка — Яндекс Браузер
